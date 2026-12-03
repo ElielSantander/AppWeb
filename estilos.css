@@ -27,3 +27,13 @@ h1{
     border-radius: 5px;
     color:yellowgreen;
 }
+.contenedor{
+    width: 80%;
+    height: 100vh;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: chocolate;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0px 4px 12px rebeccapurple;
+}
